@@ -151,8 +151,9 @@ const Projects: React.FC = () => {
                     </span>
                   ))}
                 </div>
-
+                  
                 {/* Botones */}
+                {/* 
                 <div className="flex gap-4">
                   {project.github && (
                     <a
@@ -176,7 +177,7 @@ const Projects: React.FC = () => {
                     </a>
                   )}
                 </div>
-
+                */}
               </div>
             </motion.div>
           ))}
